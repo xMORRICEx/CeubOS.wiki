@@ -3,7 +3,7 @@ Pessoas que possuem dificuldades no sistema linux devem seguir estes passos para
 
 - Mas o que é o DualBoot? DualBoot também conhecido como Multi-Boot é um sistema que permite que o usuario tenha mais de um sistema operacional na mesma maquina permitindo que o usuario selecione o sistema operacional que deseja iniciar ao ligar o computador.
 
-Iniciaremos este passo a passo realizando o download da iso do CeubOS no link: https://sourceforge.net/projects/ceubos/files/build/
+Iniciaremos este passo a passo realizando o download da iso do CeubOS no link: - https://sourceforge.net/projects/ceubos/files/build/
 
 
 
