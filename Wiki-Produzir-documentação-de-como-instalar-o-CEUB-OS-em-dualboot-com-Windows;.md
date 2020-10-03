@@ -129,7 +129,7 @@ height="350">
 
 
 6. clique em ok, e edite a nova partição de 1gb.
-7. altere o sistema de arquivos para ext4 e o ponto de montagem para "/Boot".
+7. altere o sistema de arquivos para fat32 e o ponto de montagem para "/Boot".
 8. selecione as flags Boot e Bios-Grub, clique em ok.
 
 
