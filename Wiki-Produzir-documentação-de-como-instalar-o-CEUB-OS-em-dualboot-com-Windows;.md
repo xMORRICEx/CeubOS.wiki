@@ -14,7 +14,7 @@ _realize o download da ISO do CeubOS no link:_ https://sourceforge.net/projects/
 
 Após o Download do arquivo, é necessário a utilização de aplicativos seja para gravar a imagem no disco ou para criar o pendrive-Bootavel.
 
-_Para nossa sorte existe um programa que funciona nos dois sistemas:_
+_existe um programa que funciona nos dois sistemas:_
 
 
 
