@@ -97,5 +97,67 @@ Nessa etapa podemos fazer de duas formas, selecionar a primeira opção para ins
 height="350">
 
 
-Deve ser criado duas partições uma ROOT configurada como "/" e outra para ser reconhecida pela BIOS para que o computador inicie o sistema, essa segunda partição chamamos de "/BOOT" em alguns casos "/BOOT.efi".
+Deve ser criado duas partições uma ROOT configurada como "/" e outra para ser reconhecida pela BIOS para que o computador inicie o sistema, essa segunda partição chamamos de "/BOOT" em alguns casos "/BOOT.efi". Neste momento deve tomar muito cuidado para não fazer alguma coisa errada para não perder os arquivos do seu HD.
 
+
+**REDIMENCIONAMENTO DO DISCO**
+
+1. Selecione a partição com o maior espaço disponivel;
+2. Clique em "Editar";
+
+
+**Seguindo o exemplo da imagem:**
+
+
+<img src="https://github.com/xMORRICEx/CeubOS/blob/master/redimencionamento1.jpg" width="500" 
+height="350">
+
+
+3. arraste a barra da direita para esquerda para definir o tamanho da nova partição;
+4. altere o sistemas de arquivo para ext4 e o ponto de montagem para "/" clique em ok.
+
+
+<img src="https://github.com/xMORRICEx/CeubOS/blob/master/redimencionando%20o%20disco.jpg" width="500" 
+height="350">
+
+
+5. após concluir a partição, edite ela novamente e arraste a barra criando uma nova partição dessa vez defina o tamanho dela para 1gb.
+
+
+<img src="https://github.com/xMORRICEx/CeubOS/blob/master/cria%C3%A7%C3%A3o%20de%20parti%C3%A7%C3%A3o2.jpg" width="500" 
+height="350">
+
+
+6. clique em ok, e edite a nova partição de 1gb.
+7. altere o sistema de arquivos para ext4 e o ponto de montagem para "/Boot".
+8. selecione as flags Boot e Bios-Grub, clique em ok.
+
+
+**Da mesma forma da imagem**
+
+
+<img src="https://github.com/xMORRICEx/CeubOS/blob/master/selecionando%20flag%20e%20formatando%20em%20fat32-BOOT.jpg" width="500" 
+height="350">
+
+
+
+No fim teremos algo semelhante a essa imagem:
+
+
+<img src="https://github.com/xMORRICEx/CeubOS/blob/master/fim%20do%20particionamento.jpg" width="500" 
+height="350">
+
+
+Clique em próximo para continuar a instalação, na próxima tela o instalador te mostra as possiveis alterações do disco rigido.
+
+
+<img src="https://github.com/xMORRICEx/CeubOS/blob/master/ap%C3%B3s%20o%20particionamento.jpg" width="500" 
+height="350"><br><img src="https://github.com/xMORRICEx/CeubOS/blob/master/instala%C3%A7%C3%A3o.jpg" width="500" height="350">
+
+
+Nessa etapa os arquivos irão ser escritos no seu disco rigido. Aguarde...  
+1. No fim da instalação clique em reiniciar, remova o seu pendrive ou disco do computador.
+2. quando o computador iniciar selecione qual sistema operacional o computador deve iniciar.
+3. pronto o Dualboot foi finalizado com sucesso...
+
+**SEJA LIVRE**  
