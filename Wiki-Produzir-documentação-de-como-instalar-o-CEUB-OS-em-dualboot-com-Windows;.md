@@ -148,7 +148,7 @@ No fim teremos algo semelhante a essa imagem:
 height="350">
 
 
-Clique em próximo para continuar a instalação, na próxima tela o instalador te mostra as possiveis alterações do disco rigido.
+Clique em próximo para continuar a instalação, na próxima tela o instalador te mostrará as possiveis alterações do disco rigido.
 
 
 <img src="https://github.com/xMORRICEx/CeubOS/blob/master/ap%C3%B3s%20o%20particionamento.jpg" width="500" 
